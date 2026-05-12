@@ -1,0 +1,15 @@
+<div class="search-container">
+  <h2>Username ძიება</h2>
+
+  <input
+    type="text"
+    placeholder="მოძებნე username..."
+    (keyup)="findtxt($event)"
+  />
+
+  <ul>
+    @for (username of (Username$ | async); track username) {
+      <li>{{ username }}</li>
+    }
+  </ul>
+</div>
